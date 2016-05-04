@@ -1,6 +1,6 @@
-Welcome to the Hackatech wiki!
+# Welcome to the Hackatech wiki!
 
 Here you can find help about the Hackatech API.
 
-All URLs in this wiki have to root : 
+All API's URL in this wiki have for root : 
 `api.hackatech.alexis-andrieu.fr`
