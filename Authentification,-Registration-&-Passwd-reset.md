@@ -10,7 +10,8 @@ To get more information about the token: [JSON Web Token](https://jwt.io/).
 **Method:** `POST`  
 **Parameters:**
 * `email`: Email address of the user you want authentificate.
-* `password`: Password of the user you want authentificate.  
+* `password`: Password of the user you want authentificate.
+  
 **Status:**  
 * `200`: The user has been successfully authenticated.
 * `401`: The credentials are invalid.
@@ -24,7 +25,7 @@ This URL needs a **TOKEN**.
 
 **URL:** `/authenticate/user`  
 **Method:** `POST`  
-**Parameters:** None  
+**Parameters:** None   
 **Status:**  
 * `200`: The user has been found.
 * `404`: The user has not been found.
@@ -39,7 +40,8 @@ By hitting this URL, you can register (create) a user.
 **Parameters:**
 * `name`: Name of the user you want create.
 * `email`: Email address of the user you want create.
-* `password`: Password of the user you want create.  
+* `password`: Password of the user you want create.   
+
 **Status:**  
 * `200`: The user has been successfully registered.
 * `422`: Name, email address or password missing. Or email address not valid. Or username / email address already used.
