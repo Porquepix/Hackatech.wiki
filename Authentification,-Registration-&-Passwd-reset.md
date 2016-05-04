@@ -24,7 +24,7 @@ By hitting this URL, you can get the user which corresponds to the token.
 This URL needs a **TOKEN**.
 
 **URL:** `/authenticate/user`  
-**Method:** `POST`  
+**Method:** `GET`  
 **Parameters:** None   
 **Status:**  
 * `200`: The user has been found.
