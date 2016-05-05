@@ -9,13 +9,13 @@ To get more information about the token: [JSON Web Token](https://jwt.io/).
 **URL:** `/authenticate`  
 **Method:** `POST`  
 **Parameters:**
-* `email`: Email address of the user you want authentificate.
-* `password`: Password of the user you want authentificate.
+* `email`: Email address of the user.
+* `password`: Password of the user.
   
 **Status:**  
 * `200`: The user has been successfully authenticated.
 * `401`: The credentials are invalid.
-* `422`: Email address or password missing. Or email address not valid.
+* `422`: Parameter(s) missing or invalid.
 * `500`: Unknown error !
 
 # Get the Authenticated User 
@@ -39,13 +39,46 @@ By hitting this URL, you can register (create) a user.
 **URL:** `/register`  
 **Method:** `POST`  
 **Parameters:**
-* `name`: Name of the user you want create.
-* `email`: Email address of the user you want create.
-* `password`: Password of the user you want create.   
+* `name`: Name of the user.
+* `email`: Email address of the user.
+* `password`: Password of the user.   
 
 **Status:**  
 * `201`: The user has been successfully registered.
-* `422`: Name, email address or password missing. Or email address not valid. Or username / email address already used.
+* `422`: Parameter(s) missing or invalid.
 * `500`: Unknown error !
 
 # Password reset
+
+## Send a password reset email
+
+By hitting this URL, you can send an email to the user to reset his password.
+
+**URL:** `/password/email`  
+**Method:** `POST`  
+**Parameters:**
+* `email`: Email address of the user.
+* `link`: URL of the form to reset the password.  
+* `title (Optional)`: Name of the link in the email.  
+
+**Status:**  
+* `200`: The email has been successfully send.
+* `422`: Parameter(s) missing or invalid.
+* `500`: Unknown error !  
+
+## Reset password of a user
+
+By hitting this URL, you can reset password of a user.
+
+**URL:** `/password/reset`  
+**Method:** `PUT`  
+**Parameters:**
+* `email`: Email address of the user.
+* `token`: The reset password token (this token is send with the reset password email).  
+* `password`: The new password of the user.  
+
+**Status:**  
+* `200`: The password has been successfully reset.
+* `422`: The token is invalid (it not exists or it not matches with the email).
+* `422`: Parameter(s) missing or invalid.
+* `500`: Unknown error ! 
