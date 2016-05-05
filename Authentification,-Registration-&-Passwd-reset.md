@@ -28,6 +28,7 @@ This URL needs a **TOKEN**.
 **Parameters:** None   
 **Status:**  
 * `200`: The user has been found.
+* `400`: The token is absent.
 * `404`: The user has not been found.
 * `500`: Unknown error !
 
