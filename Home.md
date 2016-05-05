@@ -12,3 +12,4 @@ All API's URL in this wiki have for root :
 4. [Hackathons](https://github.com/Porquepix/Hackatech/wiki/Hackathons)
 5. [Hackathons' news](https://github.com/Porquepix/Hackatech/wiki/Hackathons'-news)
 6. [Hackathons' projects teams](https://github.com/Porquepix/Hackatech/wiki/Hackathons'-projects---teams)
+7. [Other](https://github.com/Porquepix/Hackatech/wiki/Other)
