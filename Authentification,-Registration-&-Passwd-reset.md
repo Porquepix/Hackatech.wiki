@@ -44,7 +44,7 @@ By hitting this URL, you can register (create) a user.
 * `password`: Password of the user you want create.   
 
 **Status:**  
-* `200`: The user has been successfully registered.
+* `201`: The user has been successfully registered.
 * `422`: Name, email address or password missing. Or email address not valid. Or username / email address already used.
 * `500`: Unknown error !
 
