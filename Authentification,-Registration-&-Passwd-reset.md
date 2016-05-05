@@ -79,6 +79,6 @@ By hitting this URL, you can reset password of a user.
 
 **Status:**  
 * `200`: The password has been successfully reset.
-* `422`: The token is invalid (it not exists or it not matches with the email).
+* `400`: The token is invalid (it not exists or it not matches with the email).
 * `422`: Parameter(s) missing or invalid.
 * `500`: Unknown error ! 
