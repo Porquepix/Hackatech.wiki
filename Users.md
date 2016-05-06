@@ -2,7 +2,7 @@ Hackatech's API can haddle operations on a user.
 
 # Profile
 
-By hitting this URL, you can get the profile of a user.
+By hitting this URL, you can get the profile of a user.  
 This URL needs a **TOKEN**.
 
 **URL:** `/users/{user_id}`  
@@ -16,7 +16,7 @@ This URL needs a **TOKEN**.
 
 # Update user profile 
 
-By hitting this URL, you can update the profile of a user.
+By hitting this URL, you can update the profile of a user.  
 This URL needs a **TOKEN**.
 
 **URL:** `/users/{user_id}`  
